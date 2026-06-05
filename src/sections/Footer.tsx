@@ -1,16 +1,18 @@
-import { ArrowUpRightIcon, Github, Linkedin, Instagram } from "lucide-react";
+import { FiArrowUpRight } from "react-icons/fi";
+import { FaInstagram } from "react-icons/fa";
+import { FaGithub, FaLinkedin  } from "react-icons/fa";
 import { SiLeetcode } from "react-icons/si";
 
 const footerLinks = [
     {
         title: "LinkedIn",
         href: "https://linkedin.com/in/amirrazvi8",
-        icon: <Linkedin className="size-4" />,
+        icon: <FaLinkedin  className="size-4" />,
     },
     {
         title: "GitHub",
         href: "https://github.com/amirrazvi8",
-        icon: <Github className="size-4" />,
+        icon: <FaGithub  className="size-4" />,
     },
     {
         title: "LeetCode",
@@ -20,7 +22,7 @@ const footerLinks = [
     {
         title: "Instagram",
         href: "https://instagram.com/amirrazvi8",
-        icon: <Instagram className="size-4" />,
+        icon: <FaInstagram className="size-4" />,
     },
 ];
 
@@ -43,7 +45,7 @@ export const Footer = () => {
                             >
                                 {link.icon}
                                 <span className="font-semibold">{link.title}</span>
-                                <ArrowUpRightIcon className="size-4" />
+                                <FiArrowUpRight className="size-4" />
                             </a>
                         ))}
                     </nav>
