@@ -1,7 +1,8 @@
 import { Fragment } from "react/jsx-runtime";
 import { FaReact, FaNodeJs } from "react-icons/fa";
 import { RiNextjsLine } from "react-icons/ri";
-import { SiRedux, SiMongodb, SiMysql, SiLangchain, SiDocker, SiGithubactions, SiPython, SiNumpy, SiPandas } from "react-icons/si";
+import { SiRedux, SiMongodb, SiMysql, SiLangchain, SiDocker, SiGithubactions, SiPython, SiNumpy, SiPandas, SiLanggraph, SiJavascript } from "react-icons/si";
+import { FaJava } from "react-icons/fa";
 import { PiMicrosoftExcelLogoFill } from "react-icons/pi";
 import { BsBarChartFill } from "react-icons/bs";
 
@@ -9,6 +10,10 @@ const skills = [
     {
         title: "Power BI",
         icon: <BsBarChartFill />,
+    },
+    {
+        title: "JavaScript ",
+        icon: <SiJavascript  />,
     },
     {
         title: "React.js",
@@ -35,8 +40,16 @@ const skills = [
         icon: <SiMysql />,
     },
     {
-        title: "Landchain",
+        title: "Java",
+        icon: <FaJava />,
+    },
+    {
+        title: "Langchain",
         icon: <SiLangchain />,
+    },
+    {
+        title: "Langgraph",
+        icon: <SiLanggraph />,
     },
     {
         title: "Docker",
